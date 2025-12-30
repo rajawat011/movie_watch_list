@@ -1,0 +1,174 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #141414;
+}
+
+/*--------------------------------HEADER--------------------------- */
+
+header {
+    height: 30vh;
+    background-image: linear-gradient(rgba(20,20,20,0.8)), url('https://us1.discourse-cdn.com/firecore/original/2X/a/a7267662638d85a9ec016eb618711721756bb1fb.jpeg');
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    
+}
+
+.banner {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+h1 {
+    margin: 0;
+    font-size: 3rem;
+}
+
+a {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.position {
+    width: 100vw;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    top: 28vh;
+}
+
+.search {
+    display: flex;
+    align-items: stretch; 
+    background-color: white;
+    width: 70vw;
+}
+
+/* -------------------------INPUT AND BUTTON------------------------ */
+
+input:focus {
+    outline: none;
+    
+}
+
+.movie-name,
+.movie-search {
+    font-weight: 600;
+    background-color: #EEEEEE;
+    font-size: 16px;
+    box-sizing: border-box; 
+    height: 40px;           
+    line-height: normal;    
+    vertical-align: middle; 
+    border: none;           
+    margin: 0;    
+}
+
+button.movie-search {
+    padding:  0 30px;
+    background-color: #D3D3D3; 
+}
+
+.movie-name {
+   padding: 10px 40px;
+   width: 95%;
+}
+
+/* -----------------------------MAIN--------------------------------- */
+
+main{
+    margin:  30px 50px 0 50px;
+    color: white;
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.result {
+    height: 20vh;
+    display: flex;
+    gap: 20px;
+    padding: 20px 0 20px 0;
+    border-bottom: 1px solid #D3D3D3;
+}
+
+.poster {
+    height: 100%;
+    width: 130px;
+    object-fit: cover;
+}
+
+.movie-data {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+}
+
+dt {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+   height: min-content;
+}
+
+.ratings {
+    margin: 0;
+}
+
+h1 {
+    margin: 0;
+    font-size: 25px;
+}
+
+dl {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 18px;
+    margin: 0;
+}
+
+dd {
+    margin: 0;
+}
+
+.add-btn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+}
+
+.watchlist {
+    margin: 0;
+}
+
+.fa-star {
+    color: yellow;
+}
+
+.add {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    border: none;
+}
+
+span {
+    font-size: 0.8em;
+}
+
+.plot {
+    max-width: 730px;
+}
+
+
