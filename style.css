@@ -85,8 +85,6 @@ button.movie-search {
 main{
     margin:  30px 50px 0 50px;
     color: white;
-    display: flex;
-    flex-direction: column-reverse;
 }
 
 .result {
@@ -95,6 +93,15 @@ main{
     gap: 20px;
     padding: 20px 0 20px 0;
     border-bottom: 1px solid #D3D3D3;
+}
+
+.remove {
+    height: fit-content;
+    padding: 0;
+    background-color: transparent;
+    border: none;
+    position: fixed;
+    right: 70px;
 }
 
 .poster {
